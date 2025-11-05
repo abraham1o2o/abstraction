@@ -11,4 +11,14 @@ public abstract class Network {
         this.subnetMask = subnetMask;
         this.dnsServer = dnsServer;
     }
+    abstract String assignIp();
+
+    abstract String getDnsServer();
+
+    abstract String getSubnetMask();
+
+    abstract String getDefaultGateway();
+
+    String getNetworkIpAddress() { return networkIpAddress; }
+
 }
