@@ -12,4 +12,15 @@ public class KampalaBranch extends Network {
         }
         else System.out.println("incorrect password, no connection is established");
     }
+    @Override
+    String getDnsServer() { return dnsServer;    }
+
+    @Override
+    String getSubnetMask() {return subnetMask; }
+
+    @Override
+    String getDefaultGateway() {   return defaultGateway;   }
+
+    @Override
+    String assignIp() { return networkIpAddress + ipAssignment++; }
 }
